@@ -1,0 +1,8 @@
+### Criar usuário (Register)
+POST http://localhost:3333/users/register
+Content-Type: application/json
+
+{
+  "email": "jander2@sanguedoce.com",
+  "password": "123456"
+}
